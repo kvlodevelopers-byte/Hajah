@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Jadde Semijoias — catálogo de brincos, correntes, colares e acessórios.">
+  <title>Jadde Semijoias | Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="page">
+    <aside class="sidebar">
+      <button class="close-menu" id="closeMenu" aria-label="Fechar menu">×</button>
+      <div class="brand">
+        <img src="assets/logo.jpg" alt="Jadde Semijoias">
+      </div>
+
+      <nav>
+        <span class="nav-title">CATÁLOGO</span>
+        <button class="nav-link active" data-filter="Todos">Todos</button>
+        <button class="nav-link" data-filter="Brincos">Brincos</button>
+        <button class="nav-link" data-filter="Correntes">Correntes</button>
+        <button class="nav-link" data-filter="Colares">Colares</button>
+        <button class="nav-link" data-filter="Anéis">Anéis</button>
+        <button class="nav-link" data-filter="Pulseiras">Pulseiras</button>
+      </nav>
+
+      <div class="sidebar-bottom">
+        <p>Elegância que acompanha você.</p>
+        <a href="#contato">Fale conosco</a>
+      </div>
+    </aside>
+
+    <main>
+      <header class="topbar">
+        <button class="menu-btn" id="menuBtn" aria-label="Abrir menu">☰</button>
+        <div class="mobile-logo">JADDE <span>SEMIJOIAS</span></div>
+        <div class="top-actions">
+          <button id="searchBtn" class="icon-btn" aria-label="Pesquisar">⌕</button>
+          <a class="whatsapp-top" id="topWhatsApp" href="#" target="_blank">WhatsApp</a>
+        </div>
+      </header>
+
+      <section class="hero">
+        <div class="hero-content">
+          <span class="eyebrow">COLEÇÃO ESPECIAL</span>
+          <h1>Detalhes que<br><em>fazem a diferença.</em></h1>
+          <p>Descubra peças sofisticadas para transformar cada momento em uma ocasião especial.</p>
+          <a href="#catalogo" class="hero-btn">Explorar coleção</a>
+        </div>
+        <div class="hero-decoration">J</div>
+      </section>
+
+      <section class="intro" id="catalogo">
+        <div>
+          <span class="eyebrow">NOSSO CATÁLOGO</span>
+          <h2>Peças para <em>brilhar</em></h2>
+        </div>
+        <p>Escolha sua peça favorita e solicite atendimento personalizado pelo WhatsApp.</p>
+      </section>
+
+      <div class="catalog-toolbar">
+        <div class="category-pills">
+          <button class="pill active" data-filter="Todos">Todos</button>
+          <button class="pill" data-filter="Brincos">Brincos</button>
+          <button class="pill" data-filter="Correntes">Correntes</button>
+          <button class="pill" data-filter="Colares">Colares</button>
+          <button class="pill" data-filter="Anéis">Anéis</button>
+          <button class="pill" data-filter="Pulseiras">Pulseiras</button>
+        </div>
+        <div class="search-wrap" id="searchWrap">
+          <input id="searchInput" type="search" placeholder="Buscar peça..." aria-label="Buscar peça">
+        </div>
+      </div>
+
+      <section class="products" id="products"></section>
+
+      <section class="contact" id="contato">
+        <div>
+          <span class="eyebrow">ATENDIMENTO</span>
+          <h2>Encontrou sua peça?</h2>
+          <p>Chame a Jadde no WhatsApp para consultar disponibilidade, valores e detalhes da peça.</p>
+        </div>
+        <a class="contact-btn" id="contactWhatsApp" href="#" target="_blank">Pedir pelo WhatsApp →</a>
+      </section>
+
+      <footer>
+        <div class="footer-brand">JADDE <span>SEMIJOIAS</span></div>
+        <p>Elegância, delicadeza e personalidade.</p>
+        <small>© 2026 Jadde Semijoias. Todos os direitos reservados.</small>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
